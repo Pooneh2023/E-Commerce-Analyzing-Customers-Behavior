@@ -1,0 +1,22 @@
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+.ipynb_checkpoints/
+
+# Data (usually don't commit)
+data/raw/
+data/interim/
+data/processed/
+
+# Models / artifacts (optional: often ignore, or keep only small ones)
+reports/models/
+mlruns/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
